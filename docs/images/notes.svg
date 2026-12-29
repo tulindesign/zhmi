@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="66" viewBox="0 0 230 66" role="img" aria-labelledby="name">
+  <title id="name">Что нового · Версия 1.7.13</title>
+  <defs>
+    <linearGradient id="face" x1="0" x2="0.22" y1="0" y2="1">
+      <stop stop-color="#f6f9ff"/>
+      <stop offset="1" stop-color="#eaf1ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="3.5" width="225" height="59" rx="14" fill="url(#face)" stroke="#c6d6f1" stroke-opacity="1"/>
+  <rect x="3.5" y="4.5" width="223" height="57" rx="13" fill="none" stroke="#fff" stroke-opacity="0.6"/>
+  <g transform="translate(16.5 19.5) scale(1.6875)" fill="#1256c2"><path d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/></g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="54" y="30" fill="#1256c2" font-weight="600" font-size="15" letter-spacing="-.15">Что нового</text>
+    <text x="54" y="48" fill="#466290" font-weight="500" font-size="12.5">Версия 1.7.13</text>
+  </g>
+  <path d="M186 33h14m-6-6 6 6-6 6" fill="none" stroke="#3666b7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bootstrap Icons · stars
+The MIT License (MIT)
+
+Copyright (c) 2019-2024 The Bootstrap Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+  -->
+</svg>

@@ -3,16 +3,14 @@
 </p>
 <h1 align="center">ЖЖЖЖММмии</h1>
 <p align="center">
-  Сжимайте фото и видео прямо в Finder и Проводнике.<br>
-  Файлы обрабатываются на вашем компьютере. Оригиналы остаются на месте.
+  Сжимайте фото и видео локально.<br>
+  Прямо в Finder и Проводнике Windows.
 </p>
 
 <p align="center">
-  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Mac-Universal.dmg"><strong>Скачать для macOS</strong> · DMG</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Windows-Setup-x64.exe"><strong>Скачать для Windows</strong> · EXE</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/tulindesign/zhmi/releases/tag/v1.7.13">Что нового в 1.7.13</a>
+  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Mac-Universal.dmg"><img src="docs/images/macos.svg" width="230" alt="Скачать для macOS · DMG, 29,2 МБ"></a>
+  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Windows-Setup-x64.exe"><img src="docs/images/windows.svg" width="230" alt="Скачать для Windows · EXE, 9,8 МБ"></a>
+  <a href="https://github.com/tulindesign/zhmi/releases/tag/v1.7.13"><img src="docs/images/notes.svg" width="230" alt="Что нового в версии 1.7.13"></a>
 </p>
 
 <details>
@@ -82,3 +80,24 @@
 - **Видео.** Кодирует в HEVC с аппаратным ускорением, если оно доступно. При необходимости переключается на процессор.
 - **Снимки и записи экрана.** Может предложить сжатие после сохранения или сразу создать копию. В Windows эти действия настраиваются отдельно для снимков и записей.
 - **Язык и обновления.** Интерфейс выбирает русский или английский по языку системы. Проверить обновления вручную можно в настройках.
+
+## Под капотом
+
+Приложение сжимает файлы по очереди. Пока кодируется видео, можно добавить фотографии, отменить одно задание или остановить всю очередь.
+
+| Компонент | macOS | Windows |
+| --- | --- | --- |
+| Интерфейс | **Swift**, SwiftUI и AppKit | **Rust** и Win32 |
+| Обработка файлов | Отдельный процесс на **Go** | Фоновый поток на **Rust** |
+| Интеграция | Служба Finder и строка меню | Расширение Проводника и трей |
+| Ускорение HEVC | Apple VideoToolbox | NVIDIA NVENC, Intel Quick Sync, AMD AMF |
+
+### Как приложение сжимает файл
+
+1. **Анализ.** `ffprobe` определяет формат, разрешение, частоту кадров и состав дорожек. Приложение подбирает параметры с учётом выбранного профиля.
+2. **Сжатие.** FFmpeg 9.1 записывает результат во временную папку. Для видео приложение пробует доступный аппаратный кодировщик. Если ускоритель недоступен, приложение использует x265 на процессоре.
+3. **Проверка.** Приложение сравнивает размеры файлов, повторно читает параметры копии и проверяет, не изменился ли оригинал. Если копия не стала меньше или не прошла проверку, приложение удаляет временный файл.
+
+Медиафайлы остаются на компьютере. FFmpeg собран без поддержки сетевых протоколов. Для проверки и загрузки обновлений приложение обращается к [GitHub Releases](https://github.com/tulindesign/zhmi/releases).
+
+[Исходники кодеков, лицензии и инструкции по сборке](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Source.zip)
