@@ -1,16 +1,79 @@
-<p align="center"><img src="docs/images/icon.png" width="84" alt=""></p>
-<h1 align="center">ЖЖЖЖММмии · 1.7.12</h1>
-<p align="center">Сжатие фото и видео в Finder и Проводнике. Оригиналы остаются на месте.</p>
+<p align="center">
+  <img src="docs/images/icon.png" width="92" alt="">
+</p>
+<h1 align="center">ЖЖЖЖММмии</h1>
+<p align="center">
+  Сжимайте фото и видео прямо в Finder и Проводнике.<br>
+  Файлы обрабатываются на вашем компьютере. Оригиналы остаются на месте.
+</p>
 
 <p align="center">
-  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.12/Zhmi-1.7.12-Mac-Universal.dmg"><strong>Скачать для macOS</strong> · DMG</a>
+  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Mac-Universal.dmg"><strong>Скачать для macOS</strong> · DMG</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.12/Zhmi-1.7.12-Windows-Setup-x64.exe"><strong>Скачать для Windows</strong> · EXE</a>
+  <a href="https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Windows-Setup-x64.exe"><strong>Скачать для Windows</strong> · EXE</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/tulindesign/zhmi/releases/tag/v1.7.13">Что нового в 1.7.13</a>
 </p>
 
-[Что нового в 1.7.12](https://github.com/tulindesign/zhmi/releases/tag/v1.7.12) · [Исходники кодеков и лицензии](https://github.com/tulindesign/zhmi/releases/download/v1.7.12/Zhmi-1.7.12-Source.zip) · [Последняя версия](https://github.com/tulindesign/zhmi/releases/latest)
+## macOS
+
+Перетащите приложение из DMG в «Программы» и откройте его один раз. В Finder выделите файлы, нажмите правой кнопкой и выберите **«Сжать · ЖЖЖЖММмии»**. Команда также доступна в меню «Службы».
+
+<table>
+  <tr>
+    <td width="52%" align="center" valign="middle">
+      <img src="docs/images/settings-mac.png" width="430" alt="Настройки macOS в светлой теме. Для фото выбрано «Бережно», для видео — «Баланс»">
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <img src="docs/images/queue-mac.png" width="390" alt="Очередь в тёмной теме. Фото уменьшилось на 70 %, видео сжимается, снимок экрана ждёт">
+      <p>Следите за очередью в строке меню или в отдельном окне. Крестик отменяет сжатие одного файла.</p>
+      <img src="docs/images/capture-mac.png" width="310" alt="Предложение сжать новый снимок экрана с сохранением оригинала">
+    </td>
+  </tr>
+</table>
+
+Перетащите файлы в окно настроек или нажмите <kbd>⌘</kbd> + <kbd>O</kbd>. Чтобы сжать файл или изображение из буфера обмена, нажмите <kbd>⌘</kbd> + <kbd>V</kbd>.
+
+<sub>macOS 13 и новее · Одна сборка для Apple Silicon и Intel</sub>
+
+## Какой профиль выбрать
+
+Для фото и видео можно задать разное качество. Начните с **«Баланса»** и оставьте разрешение «Исходное», если важны размеры кадра.
+
+| Профиль | Когда пригодится |
+| --- | --- |
+| **Бережно** | Для фотографий с мелкими деталями и записей экрана с текстом. |
+| **Баланс** | Для повседневных снимков и роликов, которыми хочется поделиться. |
+| **Сильнее** | Когда важен небольшой файл. Видео с высокой частотой кадров сжимается до 30 кадров/с. |
+
+Приложение сохраняет копию рядом с оригиналом, на рабочем столе или в выбранной папке. Если уменьшить файл не удалось, лишней копии не будет.
+
+## Windows
+
+Запустите установщик и откройте приложение из меню «Пуск». Перетащите файлы в окно или выберите **«Сжать · ЖЖЖЖММмии»** в Проводнике. В Windows 11 команда может находиться в разделе **«Показать дополнительные параметры»**.
 
 <p align="center">
-  <img src="docs/images/settings-mac.png" width="46%" alt="Настройки приложения на Mac">
-  <img src="docs/images/queue-mac.png" width="46%" alt="Очередь сжатия на Mac">
+  <img src="docs/images/settings-windows.png" width="45%" alt="Windows в светлой теме. Ссылки, сжатие из буфера и выбор файлов в нижней строке">
+  &nbsp;
+  <img src="docs/images/drop-windows.png" width="45%" alt="Windows в тёмной теме. Зона для перетаскивания фото и видео">
 </p>
+
+В окне приложения нажмите <kbd>Ctrl</kbd> + <kbd>O</kbd>, чтобы выбрать файлы, или <kbd>Ctrl</kbd> + <kbd>V</kbd>, чтобы сжать содержимое буфера. Кольцо на значке в трее показывает ход сжатия. Нажмите на него, чтобы открыть очередь.
+
+<sub>Windows 10 и 11 · x64</sub>
+
+## Что ещё умеет приложение
+
+- **Фото и анимация.** Для фотографий выбирает WebP или AVIF. Анимированные GIF и APNG сохраняет в WebP.
+- **Видео.** Кодирует в HEVC с аппаратным ускорением, если оно доступно. При необходимости переключается на процессор.
+- **Снимки и записи экрана.** Может предложить сжатие после сохранения или сразу создать копию. В Windows эти действия настраиваются отдельно для снимков и записей.
+- **Язык и обновления.** Интерфейс выбирает русский или английский по языку системы. Проверить обновления вручную можно в настройках.
+
+<details>
+<summary>Кодеки и лицензии</summary>
+
+Для обработки медиа приложение запускает FFmpeg и ffprobe локально. В сборку FFmpeg входят x265, libwebp и libaom.
+
+[Исходники кодеков, лицензии и инструкции по сборке · ZIP](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Source.zip) · [Все версии](https://github.com/tulindesign/zhmi/releases)
+
+</details>
