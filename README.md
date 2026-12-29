@@ -15,6 +15,20 @@
   <a href="https://github.com/tulindesign/zhmi/releases/tag/v1.7.13">Что нового в 1.7.13</a>
 </p>
 
+<details>
+<summary>Все файлы версии 1.7.13</summary>
+
+| Файл | Назначение | Размер |
+| --- | --- | ---: |
+| [Zhmi-1.7.13-Mac-Universal.dmg](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Mac-Universal.dmg) | Установка на Mac | 29,2 МБ |
+| [Zhmi-1.7.13-Windows-Setup-x64.exe](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Windows-Setup-x64.exe) | Установка и обновление Windows | 9,8 МБ |
+| [Zhmi-1.7.13-Mac-Universal.zip](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Mac-Universal.zip) | Автообновление macOS | 27,3 МБ |
+| [Zhmi-1.7.13-Source.zip](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Source.zip) | Исходники кодеков, лицензии и инструкции по сборке | 41,4 МБ |
+
+[Все версии](https://github.com/tulindesign/zhmi/releases)
+
+</details>
+
 ## macOS
 
 Перетащите приложение из DMG в «Программы» и откройте его один раз. В Finder выделите файлы, нажмите правой кнопкой и выберите **«Сжать · ЖЖЖЖММмии»**. Команда также доступна в меню «Службы».
@@ -68,12 +82,3 @@
 - **Видео.** Кодирует в HEVC с аппаратным ускорением, если оно доступно. При необходимости переключается на процессор.
 - **Снимки и записи экрана.** Может предложить сжатие после сохранения или сразу создать копию. В Windows эти действия настраиваются отдельно для снимков и записей.
 - **Язык и обновления.** Интерфейс выбирает русский или английский по языку системы. Проверить обновления вручную можно в настройках.
-
-<details>
-<summary>Кодеки и лицензии</summary>
-
-Для обработки медиа приложение запускает FFmpeg и ffprobe локально. В сборку FFmpeg входят x265, libwebp и libaom.
-
-[Исходники кодеков, лицензии и инструкции по сборке · ZIP](https://github.com/tulindesign/zhmi/releases/download/v1.7.13/Zhmi-1.7.13-Source.zip) · [Все версии](https://github.com/tulindesign/zhmi/releases)
-
-</details>
